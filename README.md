@@ -6,6 +6,9 @@ A Django REST API for managing a frontier town's bounty board. Every outlaw in t
 
 ---
 
+# Name - Sugandh Kumar
+# Roll - 24B0357
+
 ## 🎯 Frontier Chosen — Bounty Board
 
 You run the **official bounty office** of a frontier town deep in the Wild West. Outlaws are posted on the board with a reward for whoever brings them in. Only you can see your own postings — this isn't a public noticeboard. Each bounty tracks the outlaw's name, the reward on their head, whether they're still `wanted` or already `captured`, their threat level, and whether they can be brought in dead or alive.
